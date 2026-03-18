@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ঈদ সালামি বট - সালামি চাচাকে কনভিন্স করো এবং ঈদ সালামি জিতে নাও! বিকাশে সালামি পাঠানো হবে।">
+  <title>🌙 ঈদ সালামি বট | সালামি চাচাকে কনভিন্স করো!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated Background Elements -->
+  <div class="bg-stars" id="bgStars"></div>
+  <div class="crescent-moon"></div>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header class="chat-header">
+      <div class="header-content">
+        <div class="avatar-wrapper">
+          <div class="avatar">🧔</div>
+          <div class="online-dot"></div>
+        </div>
+        <div class="header-info">
+          <h1>সালামি চাচা</h1>
+          <p class="subtitle">আমাকে কনভিন্স করো, সালামি পাও! 🌙</p>
+        </div>
+        <button class="reset-btn" id="resetBtn" title="আবার খেলো">🔄</button>
+      </div>
+      <!-- Score Bar -->
+      <div class="score-section">
+        <div class="score-bar-container">
+          <div class="score-bar" id="scoreBar" style="width: 0%"></div>
+        </div>
+        <div class="score-labels">
+          <span>কনভিন্সিং পাওয়ার</span>
+          <span class="score-value" id="scoreValue">0%</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Chat Area -->
+    <main class="chat-area" id="chatArea">
+      <div class="welcome-message">
+        <div class="welcome-icon">🌙✨</div>
+        <h2>আস্সালামু আলাইকুম!</h2>
+        <p>আমি সালামি চাচা। ঈদের সালামি চাও? আমাকে কনভিন্স করো কেন তুমি সালামি পাওয়ার যোগ্য! 😏</p>
+        <div class="hint-chips">
+          <button class="chip" data-msg="আস্সালামু আলাইকুম চাচা! ঈদ মোবারক! 🌙">ঈদ মোবারক বলো 🌙</button>
+          <button class="chip" data-msg="চাচা আমি গরীব ছাত্র, সালামি দেন প্লিজ 🥺">গরীব ছাত্র কার্ড 🥺</button>
+          <button class="chip" data-msg="চাচা, আমি সারা বছর ভালো ছিলাম! সালামি পাওয়ার যোগ্য আমি!">ভালো বাচ্চা কার্ড ⭐</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- bKash Claim Section (hidden initially) -->
+    <div class="bkash-section" id="bkashSection" style="display: none;">
+      <div class="bkash-card">
+        <div class="confetti-burst" id="confettiBurst"></div>
+        <div class="win-animation">🎉🎊🌙</div>
+        <h3>মাশাআল্লাহ! তুমি জিতেছো!</h3>
+        <p class="win-amount" id="winAmount">০ টাকা সালামি!</p>
+        <div class="bkash-form">
+          <label for="bkashInput">বিকাশ নম্বর দাও:</label>
+          <div class="input-group">
+            <span class="input-prefix">🅱️</span>
+            <input type="tel" id="bkashInput" placeholder="01XXXXXXXXX" maxlength="11" pattern="01[3-9][0-9]{8}">
+          </div>
+          <button class="claim-btn" id="claimBtn">সালামি নাও! 🎁</button>
+        </div>
+        <p class="bkash-note">* সঠিক বিকাশ নম্বর দিন (01XXXXXXXXX)</p>
+      </div>
+    </div>
+
+    <!-- Success Message (hidden initially) -->
+    <div class="success-section" id="successSection" style="display: none;">
+      <div class="success-card">
+        <div class="success-icon">✅</div>
+        <h3 id="successMessage">সালামি পাঠানো হবে!</h3>
+        <button class="play-again-btn" id="playAgainBtn">আবার খেলো 🎮</button>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <footer class="input-area" id="inputArea">
+      <div class="input-wrapper">
+        <textarea id="messageInput" placeholder="সালামি চাচাকে কনভিন্স করো..." rows="1" maxlength="500"></textarea>
+        <button class="send-btn" id="sendBtn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="currentColor"/>
+          </svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
